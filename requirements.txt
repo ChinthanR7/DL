@@ -1,0 +1,5 @@
+fastapi==0.95.2
+uvicorn==0.22.0
+torch==2.2.2
+scikit-learn==1.4.2
+numpy==1.26.4
